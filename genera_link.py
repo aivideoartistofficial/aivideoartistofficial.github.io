@@ -4,7 +4,7 @@ I link vecchi nei video restano validi: cambia solo la destinazione."""
 from pathlib import Path
 
 LINKS = {
-    "higgsfield": ("Higgsfield", "https://higgsfield.ai/?fpr=aiuniverso"),
+    "higgsfield": ("Higgsfield", "https://higgsfield.ai/?fpr=elena-965e0a"),
     "pixverse": ("PixVerse", "https://motivaiprivatelimited.sjv.io/QYNRZ3"),
     "elevenlabs": ("ElevenLabs", "https://try.elevenlabs.io/fbsz4mwj1b6w"),
     "hailuo": ("Hailuo AI", "https://hailuoai.pxf.io/9VxNq5"),
