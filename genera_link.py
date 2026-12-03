@@ -10,6 +10,7 @@ LINKS = {
     "hailuo": ("Hailuo AI", "https://hailuoai.pxf.io/9VxNq5"),
     "vidogrid": ("VidoGrid", "https://vidogrid.ai"),
     "loremotion": ("LoreMotion", "https://loremotion.com"),
+    "infinall": ("Infinall", "https://app.infinall.ai/signup?ref=PXVGSMXX"),
 }
 
 PAGINA = """<!doctype html>
